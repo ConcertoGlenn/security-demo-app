@@ -1,0 +1,9 @@
+node_modules/
+package.json
+package-lock.json
+dashboard/
+College-Security-Class-Presentation-Plan.md
+Codespaces-Setup-Walkthrough.md
+.DS_Store
+data/
+*.db

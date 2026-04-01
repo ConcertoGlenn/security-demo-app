@@ -1,0 +1,37 @@
+{
+  "name": "Security Demo App",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:22",
+
+  "postCreateCommand": "bash .devcontainer/post-create.sh",
+
+  "forwardPorts": [4000, 4100],
+  "portsAttributes": {
+    "4000": {
+      "label": "Backend API",
+      "visibility": "public",
+      "onAutoForward": "notify"
+    },
+    "4100": {
+      "label": "Frontend (Vite)",
+      "visibility": "public",
+      "onAutoForward": "openBrowser"
+    }
+  },
+
+  "containerEnv": {
+    "ANTHROPIC_API_KEY": "${localEnv:ANTHROPIC_API_KEY}"
+  },
+
+  "customizations": {
+    "vscode": {
+      "settings": {
+        "terminal.integrated.fontSize": 18,
+        "terminal.integrated.defaultProfile.linux": "bash"
+      }
+    }
+  },
+
+  "hostRequirements": {
+    "cpus": 4
+  }
+}
